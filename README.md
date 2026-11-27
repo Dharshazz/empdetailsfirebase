@@ -258,11 +258,9 @@ public class Emp {
 
 ```
 ## OUTPUT
+<img width="1584" height="993" alt="Android Studio Emulator with Updated Employee List (1)" src="https://github.com/user-attachments/assets/88918702-4861-4576-be00-2ae0c86a869a" />
 
-<img width="1726" height="1081" alt="image" src="https://github.com/user-attachments/assets/c09dd376-1a5a-456c-b469-eaf02ba3b951" />
-
-
-<img width="1915" height="1030" alt="image" src="https://github.com/user-attachments/assets/0aa40222-e6eb-4a29-9bfe-8b2c2e19583f" />
+<img width="1710" height="920" alt="Firebase Realtime Database Employee Records" src="https://github.com/user-attachments/assets/7db564f3-6a9b-4bfa-8eab-58d3fa80332c" />
 
 
 
